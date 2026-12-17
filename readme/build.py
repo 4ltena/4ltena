@@ -28,7 +28,7 @@ W = 840  # SVG の幅。スマホ（約 340px）で 0.4 倍になるので、字
 THEMES = {
     'dark': dict(paper='#090d0e', card='#141819', muted='#202526', fg='#ebeff0', label='#cdd2d3', sub='#b1b5b6',
                  subtle='#95999a', line='#212526', strong='#2b3031', accent='#90d7e2'),
-    'light': dict(paper='#f4f7f7', card='#f4f7f7', muted='#e4e9ea', fg='#151c1d', label='#4d5455', sub='#4d5455',
+    'light': dict(paper='#f4f7f7', card='#e9eeef', muted='#e4e9ea', fg='#151c1d', label='#4d5455', sub='#4d5455',
                   subtle='#606667', line='#dcdede', strong='#c8cbcb', accent='#176a76'),
 }
 # 経歴の英語名：資格は altena.me の英語版（en.js の CERT）、学校とコンテストはここ
@@ -242,17 +242,6 @@ def panel(s, color):
     s.add(f'<rect width="{s.w}" height="{s.h}" rx="2" fill="{color}"/>')
 
 
-def band(theme, kind):
-    """帯の色。dark はサイトのダーク（黒と濃い灰の帯）、light はサイトの明るい帯（明るい地と灰の帯）"""
-    if theme == 'dark':
-        if kind == 'graphite':
-            return THEMES['dark'] | dict(paper='#1a1f20', card='#23292a', muted='#2e3435', line=mix('#1a1f20', '#ffffff', .1), strong=mix('#1a1f20', '#ffffff', .16))
-        return THEMES['dark']
-    if kind == 'graphite':
-        return THEMES['light'] | dict(paper='#dfe4e5', card='#edf1f2', muted='#d1d7d8', line=mix('#dfe4e5', '#000000', .12), strong=mix('#dfe4e5', '#000000', .2))
-    return THEMES['light']
-
-
 def sec_head(s, y, title, meta=None):
     """節の見出し（大きい題・右に補い・下に罫線）。罫線の位置を返す"""
     c = s.c
@@ -270,7 +259,7 @@ def sub_head(s, y, title, value=None, rule=True):
 
 
 def band_head(theme, title, meta=None):
-    s = Svg(132, band(theme, 'paper'), title); panel(s, s.c['paper'])
+    s = Svg(132, THEMES[theme], title); panel(s, s.c['paper'])
     sec_head(s, 40, title, meta)
     return s
 
@@ -382,7 +371,7 @@ GROW = ('@keyframes gy{from{transform:scaleY(0)}}@keyframes gx{from{transform:sc
 
 def band_github(theme):
     """GitHub の区画。最初の表示で、貢献の棒が左から、言語と Stats の帯が上から順に伸びる"""
-    s = Svg(3000, band(theme, 'paper'), ' / '.join(alt_github())); panel(s, s.c['paper'])  # 高さは最後に決める（地は大きめに敷いて切る）
+    s = Svg(3000, THEMES[theme], ' / '.join(alt_github())); panel(s, s.c['paper'])  # 高さは最後に決める（地は大きめに敷いて切る）
     dark = theme == 'dark'
     sec_head(s, 40, 'GitHub', '@' + USER)
     sub_head(s, 176, 'Contributions in the last year', f"{GH['total']:,}", rule=False)
@@ -408,7 +397,7 @@ def tile(theme, it, w, h, side=None, cover=None):
     """作品タイル。地に名前をごく薄く大きく置き、右へはみ出させる。
     左上に版や状態（live なら差し色の点）、右上に言語、左下に分野と名前。
     side が left / right のときは、2 枚を隙間なく並べるので、内側に 4 ずつの溝を画像の中に取る"""
-    c = band(theme, 'paper'); s = Svg(h, c, alt_of(it), w=w)
+    c = THEMES[theme]; s = Svg(h, c, alt_of(it), w=w)
     x0, x1 = (0, w - 4) if side == 'left' else (4, w) if side == 'right' else (0, w)
     s.add(f'<clipPath id="cv"><rect x="{x0}" width="{x1 - x0}" height="{h}" rx="2"/></clipPath>'
           f'<rect x="{x0}" width="{x1 - x0}" height="{h}" rx="2" fill="{c["card"]}"/><g clip-path="url(#cv)">')
@@ -430,22 +419,27 @@ def tile(theme, it, w, h, side=None, cover=None):
     return s
 
 
+def arrow_link(s, text, y, color):
+    """右端の行き先と、別のサイトへの矢印"""
+    ax, ay = W - 32 - 12, y - 15
+    s.add(f'<path d="M{ax} {ay + 12}L{ax + 12} {ay}M{ax + 3} {ay}H{ax + 12}V{ay + 9}" fill="none" stroke="{color}" stroke-width="2.2"/>')
+    s.text(text, ax - 10, y, 26, color, anchor='end')
+
+
 def aw_head(theme):
     """Altena Works の見出し：Altena Works の印・名前・サイトへの矢印"""
-    c = band(theme, 'paper'); s = Svg(120, c, 'Altena Works — altenaworks.dev'); panel(s, c['paper'])
+    c = THEMES[theme]; s = Svg(120, c, 'Altena Works — altenaworks.dev'); panel(s, c['paper'])
     s.add(f'<svg x="28" y="30" width="52" height="52" viewBox="0 0 64 64"><clipPath id="aw-cut"><rect y="24" width="64" height="20"/></clipPath>'
           f'<g fill="none" stroke="{c["fg"]}" stroke-width="4">{AW_MARK}</g></svg>')
     s.text('Altena Works', 92, 72, 36, c['fg'], wt=500, ls=-.02)
-    ax, ay = W - 32 - 12, 72 - 15
-    s.add(f'<path d="M{ax} {ay + 12}L{ax + 12} {ay}M{ax + 3} {ay}H{ax + 12}V{ay + 9}" fill="none" stroke="{c["subtle"]}" stroke-width="2.2"/>')
-    s.text('altenaworks.dev', ax - 10, 72, 26, c['subtle'], anchor='end')
+    arrow_link(s, 'altenaworks.dev', 72, c['subtle'])
     s.add(f'<rect x="32" y="100" width="{W - 64}" height="1" fill="{c["strong"]}"/>')
     return s
 
 
 def series_head(theme, se):
     """シリーズの見出し：名前・件数・説明（メンバーのタイルが下に続く）"""
-    c = band(theme, 'paper'); probe = Svg(1, c, '')
+    c = THEMES[theme]; probe = Svg(1, c, '')
     lines = wrap(probe, se['desc'], 26, W - 56, ' ')
     s = Svg(96 + len(lines) * 38 + 24, c, f"{se['name']} series ({plural(len(se['members']), 'project')}): {se['desc']}")
     s.add(f'<rect width="{W}" height="{s.h}" rx="2" fill="{c["card"]}"/>')
@@ -499,7 +493,7 @@ def oss_alt(r):
 
 def oss_card(theme, r):
     """OSS 貢献の 1 リポジトリ：名前と star の数、説明、merge された PR（番号・題・日付）"""
-    c = band(theme, 'paper'); probe = Svg(1, c, '')
+    c = THEMES[theme]; probe = Svg(1, c, '')
     desc = wrap(probe, r['desc'], 26, W - 56, ' ') if r['desc'] else []
     rows = [(p, wrap(probe, p['title'], 28, W - 28 - 116 - 180, ' ') if p['title'] else []) for p in r['prs']]
     gap = 16 if desc else 0  # 題と説明の間
@@ -523,7 +517,7 @@ def oss_card(theme, r):
 
 # Skills と Timeline
 def band_skills(theme):
-    c = band(theme, 'graphite'); skills = CONTENT['skills']
+    c = THEMES[theme]; skills = CONTENT['skills']
     probe = Svg(1, c, ''); rows = []
     for k, v in skills:
         rows.append((wrap(probe, k, 26, 240, ' '), wrap(probe, v, 28, 500)))
@@ -564,7 +558,7 @@ def draw_heatmap(s, y0):
 
 def band_timeline(theme):
     """Timeline：年×月の濃淡と最新 6 件（名前は英語、長い名前は折り返す）"""
-    rows = [(d.replace('/', '-'), en_name(n)) for _, _, d, n, _ in TL]; c = band(theme, 'paper')
+    rows = [(d.replace('/', '-'), en_name(n)) for _, _, d, n, _ in TL]; c = THEMES[theme]
     entries = plural(len(rows), 'entry', 'entries')
     s = Svg(3000, c, f'Timeline: {entries}. Latest: ' + '; '.join(f'{d} {n}' for d, n in rows[:6])); panel(s, c['paper'])
     y = sec_head(s, 40, 'Timeline', entries)
@@ -579,7 +573,8 @@ def band_timeline(theme):
         for j, t in enumerate(lines): s.text(t, 232, y + 38 + j * 40, 28, c['fg'])
         y += 56 + (len(lines) - 1) * 40
     s.add(f'<rect x="32" y="{y}" width="{W - 64}" height="1" fill="{c["line"]}"/>')
-    s.h = y + 48
+    arrow_link(s, 'View all on altena.me', y + 60, c['subtle'])  # 画像全体が一覧のページへのリンク
+    s.h = y + 100
     return s
 
 
@@ -630,7 +625,7 @@ def blocks():
         projects=projects,
         oss=oss,
         skills=pic('skills', 'Skills — ' + ' / '.join(f'{k}: {v}' for k, v in CONTENT['skills'])),
-        timeline=pic('timeline', 'Timeline — ' + plural(len(TL), 'entry', 'entries'), TIMELINE_URL),
+        timeline=pic('timeline', 'Timeline — ' + plural(len(TL), 'entry', 'entries') + ' — View all on altena.me', TIMELINE_URL),
     )
 
 
