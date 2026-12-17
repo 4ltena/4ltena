@@ -1,7 +1,7 @@
 <a href="https://altena.me"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Altena — Software &amp; Infrastructure Engineer / Frontend Developer / 3D Artist — 3DCG / Infrastructure / OSS / Harness engineering / Prompt engineering / Engine design / Model architecture"></picture></a>
 
 <!-- github:start -->
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/github-dark.svg"><img src="assets/github-light.svg" width="100%" alt="GitHub — Contributions in the last year: 3,094 / Top languages by commit: Rust 69.4%, Python 13.7%, TypeScript 6.4%, Swift 5.9%, JavaScript 4.7% / Stats: Commits 2,009 (Own repos 1,953, Other repos 56); Pull requests 39 (Merged 35, Open 2, Closed 2); Issues 26 (Closed 14, Open 12); Stars 58 (Lux 45, combu-tokenizer 5, mosaic-probe-harness 2, 4 others 6); Repositories 34 (4ltena 24, Altena-Works 10)"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/github-dark.svg"><img src="assets/github-light.svg" width="100%" alt="GitHub — Contributions in the last year: 3,099 / Top languages by commit: Rust 69.2%, Python 13.9%, TypeScript 6.4%, Swift 5.9%, JavaScript 4.7% / Stats: Commits 2,011 (Own repos 1,955, Other repos 56); Pull requests 39 (Merged 35, Open 2, Closed 2); Issues 26 (Closed 14, Open 12); Stars 58 (Lux 45, combu-tokenizer 5, mosaic-probe-harness 2, 4 others 6); Repositories 34 (4ltena 24, Altena-Works 10)"></picture>
 <!-- github:end -->
 
 <!-- projects:start -->
@@ -9,7 +9,7 @@
 <a href="https://github.com/4ltena/portfolio"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-portfolio-dark.svg"><img src="assets/tile-portfolio-light.svg" width="100%" alt="portfolio — Website, Live, HTML"></picture></a>
 
 <a href="https://altenaworks.dev/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/altenaworks-dark.svg"><img src="assets/altenaworks-light.svg" width="100%" alt="Altena Works"></picture></a>
-<a href="https://github.com/Altena-Works/Noesis"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-noesis-dark.svg"><img src="assets/tile-noesis-light.svg" width="50%" alt="Noesis — Model architecture"></picture></a><a href="https://github.com/Altena-Works/taimatsu"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-taimatsu-dark.svg"><img src="assets/tile-taimatsu-light.svg" width="50%" alt="taimatsu — Training engine, v0.1.1, Rust / CUDA"></picture></a><a href="https://github.com/Altena-Works/Lux"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-lux-dark.svg"><img src="assets/tile-lux-light.svg" width="100%" alt="Lux — Inference engine, v1.0.0, Python"></picture></a>
+<a href="https://github.com/Altena-Works/research"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-research-dark.svg"><img src="assets/tile-research-light.svg" width="100%" alt="research — Preprints &amp; proofs, Python / Lean"></picture></a><a href="https://github.com/Altena-Works/Noesis"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-noesis-dark.svg"><img src="assets/tile-noesis-light.svg" width="50%" alt="Noesis — Model architecture"></picture></a><a href="https://github.com/Altena-Works/taimatsu"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-taimatsu-dark.svg"><img src="assets/tile-taimatsu-light.svg" width="50%" alt="taimatsu — Training engine, v0.1.1, Rust / CUDA"></picture></a><a href="https://github.com/Altena-Works/Lux"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-lux-dark.svg"><img src="assets/tile-lux-light.svg" width="100%" alt="Lux — Inference engine, v1.0.0, Python"></picture></a>
 
 <a href="https://github.com/orgs/Altena-Works/repositories?q=combu"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/series-combu-dark.svg"><img src="assets/series-combu-light.svg" width="100%" alt="Combu series: Tooling for Combu, a small model that reranks kana-kanji conversion candidates for Japanese input."></picture></a>
 <a href="https://github.com/Altena-Works/combu-corpus"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-combu-corpus-dark.svg"><img src="assets/tile-combu-corpus-light.svg" width="50%" alt="combu-corpus — Corpus pipeline, v0.1.0, Rust"></picture></a><a href="https://github.com/Altena-Works/combu-tokenizer"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-combu-tokenizer-dark.svg"><img src="assets/tile-combu-tokenizer-light.svg" width="50%" alt="combu-tokenizer — Tokenizer, v1.2.0, Rust / CUDA"></picture></a>
@@ -25,7 +25,7 @@
 <!-- skills:end -->
 
 <!-- timeline:start -->
-<a href="https://altena.me/portfolio/timeline.html"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/timeline-dark.svg"><img src="assets/timeline-light.svg" width="100%" alt="Timeline — 30 entries"></picture></a>
+<a href="https://altena.me/portfolio/timeline.html"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/timeline-dark.svg"><img src="assets/timeline-light.svg" width="100%" alt="Timeline — 30 entries — View all on altena.me"></picture></a>
 <!-- timeline:end -->
 
 <p>
