@@ -450,11 +450,16 @@ def series_head(theme, se):
 
 
 def grid(items):
-    """2 枚ずつ（left / right）。奇数なら最後の 1 枚を全幅"""
-    out = []
-    for i, it in enumerate(items):
-        if len(items) % 2 and i == len(items) - 1: out.append((it, None))
-        else: out.append((it, 'left' if i % 2 == 0 else 'right'))
+    """2 枚ずつ（left / right）。wide の作品と、並びの数が奇数のときの最後の 1 枚は全幅"""
+    out, run = [], []
+    def flush():
+        for i, it in enumerate(run):
+            out.append((it, None) if len(run) % 2 and i == len(run) - 1 else (it, 'left' if i % 2 == 0 else 'right'))
+        run.clear()
+    for it in items:
+        if it.get('wide'): flush(); out.append((it, None))  # wide の作品は 1 枚で全幅にし、前後の並びを区切る
+        else: run.append(it)
+    flush()
     return out
 
 

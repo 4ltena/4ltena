@@ -1,5 +1,5 @@
 {
-  "_使い方": "README の画像の中身。作品（featured・altenaWorks）とシリーズ、Skills の表。直して main に push すると Actions が画像と README の生成部分を作り直す。タイルは 2 枚ずつ並び、数が奇数なら最後の 1 枚を全幅にする。画像の中の字（category・label・lang・シリーズの desc・Skills）は英語。live が true なら左上に差し色の点",
+  "_使い方": "README の画像の中身。作品（featured・altenaWorks）とシリーズ、Skills の表。直して main に push すると Actions が画像と README の生成部分を作り直す。タイルは 2 枚ずつ並び、数が奇数なら最後の 1 枚を全幅にする。wide が true の作品は 1 枚で全幅にし、前後で並びを区切る。画像の中の字（category・label・lang・シリーズの desc・Skills）は英語。live が true なら左上に差し色の点",
   "featured": {
     "name": "portfolio",
     "url": "https://github.com/4ltena/portfolio",
@@ -11,6 +11,14 @@
   "altenaWorks": {
     "url": "https://altenaworks.dev/",
     "projects": [
+      {
+        "name": "research",
+        "url": "https://github.com/Altena-Works/research",
+        "category": "Preprints & proofs",
+        "label": "",
+        "lang": "Python / Lean",
+        "wide": true
+      },
       {
         "name": "Noesis",
         "url": "https://github.com/Altena-Works/Noesis",
