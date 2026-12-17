@@ -3,7 +3,7 @@
 情報系の高専4年生。3DCG、インフラ、OSS の開発に加え、AI まわりでは、ハーネスやプロンプトのエンジニアリング、エンジンの設計から、モデル自体の改良やアーキテクチャの構築まで取り組んでいます。
 
 <!-- github:start -->
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/github-dark.svg"><img src="assets/github-light.svg" width="100%" alt="GitHub — Contributions in the last year: 3,093 / Top languages by commit: Rust 69.4%, Python 13.6%, TypeScript 6.4%, Swift 5.9%, JavaScript 4.7% / Stats: Commits 2,006 (Own repos 1,950, Other repos 56); Pull requests 39 (Merged 35, Open 2, Closed 2); Issues 26 (Closed 14, Open 12); Stars 58 (Lux 45, combu-tokenizer 5, mosaic-probe-harness 2, 4 others 6); Repositories 34 (4ltena 24, Altena-Works 10)"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/github-dark.svg"><img src="assets/github-light.svg" width="100%" alt="GitHub — Contributions in the last year: 3,094 / Top languages by commit: Rust 69.4%, Python 13.7%, TypeScript 6.4%, Swift 5.9%, JavaScript 4.7% / Stats: Commits 2,009 (Own repos 1,953, Other repos 56); Pull requests 39 (Merged 35, Open 2, Closed 2); Issues 26 (Closed 14, Open 12); Stars 58 (Lux 45, combu-tokenizer 5, mosaic-probe-harness 2, 4 others 6); Repositories 34 (4ltena 24, Altena-Works 10)"></picture>
 <!-- github:end -->
 
 <!-- projects:start -->
