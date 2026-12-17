@@ -1,5 +1,7 @@
-name: GitHub-Profile-Summary-Cards
+name: Profile README images
 
+# README の画像（assets/ の生成分）と README.md の目印の間を、公開データから毎日作り直す。
+# 変化があったときだけコミットする。readme/build.py が途中で止まれば何も変えない（前日の画像が残る）
 on:
   schedule:
     - cron: "0 0 * * *"
@@ -7,18 +9,37 @@ on:
   push:
     branches:
       - main
+    paths:
+      - "readme/**"
+      - ".github/workflows/main.yml"
+
+concurrency:
+  group: readme-images
+  cancel-in-progress: false
 
 jobs:
   build:
     runs-on: ubuntu-latest
-    name: generate-github-profile-summary-cards
     permissions:
       contents: write
 
     steps:
-      - uses: actions/checkout@v3
-      - uses: vn7n24fzkq/github-profile-summary-cards@release
+      - uses: actions/checkout@v7
+
+      - name: Build images
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        with:
-          USERNAME: ${{ github.repository_owner }}
+        run: python3 readme/build.py
+
+      - name: Commit if changed
+        run: |
+          if [ -z "$(git status --porcelain -- assets README.md)" ]; then
+            echo "No changes"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A -- assets README.md
+          git commit -m "chore: update profile README images"
+          git pull --rebase origin main
+          git push origin HEAD:main

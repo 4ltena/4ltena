@@ -1,0 +1,98 @@
+{
+  "_使い方": "README の画像の中身。作品（featured・altenaWorks）とシリーズ、Skills の表。直して main に push すると Actions が画像と README の生成部分を作り直す。タイルは 2 枚ずつ並び、数が奇数なら最後の 1 枚を全幅にする。画像の中の字（category・label・lang・シリーズの desc・Skills）は英語。live が true なら左上に差し色の点",
+  "featured": {
+    "name": "portfolio",
+    "url": "https://github.com/4ltena/portfolio",
+    "category": "Website",
+    "label": "Live",
+    "live": true,
+    "lang": "HTML"
+  },
+  "altenaWorks": {
+    "url": "https://altenaworks.dev/",
+    "projects": [
+      {
+        "name": "Noesis",
+        "url": "https://github.com/Altena-Works/Noesis",
+        "category": "Model architecture",
+        "label": "",
+        "lang": ""
+      },
+      {
+        "name": "taimatsu",
+        "url": "https://github.com/Altena-Works/taimatsu",
+        "category": "Training engine",
+        "label": "v0.1.1",
+        "lang": "Rust / CUDA"
+      },
+      {
+        "name": "Lux",
+        "url": "https://github.com/Altena-Works/Lux",
+        "category": "Inference engine",
+        "label": "v1.0.0",
+        "lang": "Python"
+      }
+    ],
+    "series": [
+      {
+        "name": "Combu",
+        "url": "https://github.com/orgs/Altena-Works/repositories?q=combu",
+        "desc": "Tooling for Combu, a small model that reranks kana-kanji conversion candidates for Japanese input.",
+        "members": [
+          {
+            "name": "combu-corpus",
+            "url": "https://github.com/Altena-Works/combu-corpus",
+            "category": "Corpus pipeline",
+            "label": "v0.1.0",
+            "lang": "Rust"
+          },
+          {
+            "name": "combu-tokenizer",
+            "url": "https://github.com/Altena-Works/combu-tokenizer",
+            "category": "Tokenizer",
+            "label": "v1.2.0",
+            "lang": "Rust / CUDA"
+          }
+        ]
+      }
+    ]
+  },
+  "skills": [
+    [
+      "Languages",
+      "Python, C, JavaScript, TypeScript, HTML5 / CSS3"
+    ],
+    [
+      "Web / Backend",
+      "React, Node.js, Django, Flask"
+    ],
+    [
+      "Database",
+      "SQLite, PostgreSQL, MySQL"
+    ],
+    [
+      "Data Science & AI",
+      "NumPy, Pandas, SciPy, scikit-learn, OpenCV"
+    ],
+    [
+      "Game & 3D Development",
+      "Blender, Maya, Unity, Unreal Engine"
+    ],
+    [
+      "IoT & Hardware",
+      "Raspberry Pi, Arduino"
+    ],
+    [
+      "Infrastructure & DevOps",
+      "Docker, Linux, Prometheus"
+    ],
+    [
+      "Learning / Interested",
+      "Terraform, Ansible, Kubernetes, AWS, PyTorch, PHP, TensorFlow"
+    ],
+    [
+      "Dev Tools",
+      "Git, VS Code, Claude Code"
+    ]
+  ]
+}
