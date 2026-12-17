@@ -32,11 +32,6 @@
 
 [経歴・資格の一覧](https://altena.me/portfolio/timeline.html)
 
-## References
-
-- [nanaism/yomiyasu](https://github.com/nanaism/yomiyasu): AI生成の日本語を自然な日本語へ推敲するAgent Skill
-- [4ltena/homework-glowup](https://github.com/4ltena/homework-glowup): An Agent Skill for preparing and reviewing assignment deliverables with evidence-based checklists.
-
 ## buy a black tea ☕
 
 開発を応援いただける方はこちらから。いただいた支援は機材・サーバー費用に充てられます。
