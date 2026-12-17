@@ -412,7 +412,10 @@ def tile(theme, it, w, h, side=None, cover=None):
     x0, x1 = (0, w - 4) if side == 'left' else (4, w) if side == 'right' else (0, w)
     s.add(f'<clipPath id="cv"><rect x="{x0}" width="{x1 - x0}" height="{h}" rx="2"/></clipPath>'
           f'<rect x="{x0}" width="{x1 - x0}" height="{h}" rx="2" fill="{c["card"]}"/><g clip-path="url(#cv)">')
-    s.text(cover or it['name'], x0 + (x1 - x0) * .3, h * .58, h * .62, mix(c['card'], c['fg'], .07), wt=500, ls=-.04)
+    cv, cs = cover or it['name'], h * .62
+    # 左から 3 割の位置に置く。短い名前で右の端に届かないときは、右へ寄せて最後の字を端で切る
+    cx = max(x0 + (x1 - x0) * .3, x1 + cs * .3 - s.width(cv, cs, wt=500, ls=-.04))
+    s.text(cv, cx, h * .58, cs, mix(c['card'], c['fg'], .07), wt=500, ls=-.04)
     s.add('</g>')
     x = x0 + 28
     if it.get('live'):
@@ -499,13 +502,14 @@ def oss_card(theme, r):
     c = band(theme, 'paper'); probe = Svg(1, c, '')
     desc = wrap(probe, r['desc'], 26, W - 56, ' ') if r['desc'] else []
     rows = [(p, wrap(probe, p['title'], 28, W - 28 - 116 - 180, ' ') if p['title'] else []) for p in r['prs']]
-    h = 64 + len(desc) * 38 + 40 + sum(max(len(t), 1) * 40 + 32 for _, t in rows) + 8
+    gap = 16 if desc else 0  # 題と説明の間
+    h = 64 + gap + len(desc) * 38 + 40 + sum(max(len(t), 1) * 40 + 32 for _, t in rows) + 8
     s = Svg(h, c, oss_alt(r))
     s.add(f'<rect width="{W}" height="{h}" rx="2" fill="{c["card"]}"/>')
     s.text(r['repo'], 28, 62, 34, c['fg'], wt=500, ls=-.02)
     s.text(f"{r['stars']:,}", W - 28, 62, 28, c['fg'], fam='mono', anchor='end')
     s.text('Stars', W - 28 - s.width(f"{r['stars']:,}", 28, 'mono') - 10, 62, 26, c['subtle'], anchor='end')
-    y = 62
+    y = 62 + gap
     for t in desc: y += 38; s.text(t, 28, y, 26, c['label'])
     y += 28
     for p, title in rows:
