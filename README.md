@@ -48,4 +48,4 @@
 <a href="mailto:contact@altena.me"><img src="assets/icon-mail.svg" width="24" alt="Mail"></a>
 </p>
 
-<a href="https://altena.me"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg"><img src="assets/footer-light.svg" width="100%" alt="Altena — Alt &amp; Higher Standards"></picture></a>
+<a href="https://altena.me"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg"><img src="assets/footer-light.svg" width="100%" alt="Altena — altena.me"></picture></a>
