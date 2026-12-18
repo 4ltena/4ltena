@@ -1,7 +1,7 @@
 <a href="https://altena.me"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Altena — Software &amp; Infrastructure Engineer / Frontend Developer / 3D Artist — 3DCG / Infrastructure / OSS / Harness engineering / Prompt engineering / Engine design / Model architecture"></picture></a>
 
 <!-- github:start -->
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/github-dark.svg"><img src="assets/github-light.svg" width="100%" alt="GitHub — Contributions in the last year: 3,099 / Top languages by commit: Rust 69.2%, Python 13.9%, TypeScript 6.4%, Swift 5.9%, JavaScript 4.7% / Stats: Commits 2,011 (Own repos 1,955, Other repos 56); Pull requests 39 (Merged 35, Open 2, Closed 2); Issues 26 (Closed 14, Open 12); Stars 58 (Lux 45, combu-tokenizer 5, mosaic-probe-harness 2, 4 others 6); Repositories 34 (4ltena 24, Altena-Works 10)"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/github-dark.svg"><img src="assets/github-light.svg" width="100%" alt="GitHub — Contributions in the last year: 3,100 / Top languages by commit: Rust 69.2%, Python 13.9%, TypeScript 6.4%, Swift 5.9%, JavaScript 4.7% / Stats: Commits 2,014 (Own repos 1,958, Other repos 56); Pull requests 39 (Merged 35, Open 2, Closed 2); Issues 26 (Closed 14, Open 12); Stars 58 (Lux 45, combu-tokenizer 5, mosaic-probe-harness 2, 4 others 6); Repositories 34 (4ltena 24, Altena-Works 10)"></picture>
 <!-- github:end -->
 
 <!-- projects:start -->
