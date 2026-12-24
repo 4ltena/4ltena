@@ -1,7 +1,7 @@
 <a href="https://altena.me"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Altena — Software &amp; Infrastructure Engineer / Frontend Developer / 3D Artist — 3DCG / Infrastructure / OSS / Harness engineering / Prompt engineering / Engine design / Model architecture"></picture></a>
 
 <!-- github:start -->
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/github-dark.svg"><img src="assets/github-light.svg" width="100%" alt="GitHub — Contributions in the last year: 3,108 / Top languages by commit: Rust 69.0%, Python 14.2%, TypeScript 6.4%, Swift 5.8%, JavaScript 4.6% / Stats: Commits 2,020 (Own repos 1,964, Other repos 56); Pull requests 39 (Merged 35, Open 2, Closed 2); Issues 26 (Closed 14, Open 12); Stars 67 (Lux 46, 4ltena 9, combu-tokenizer 5, 4 others 7); Repositories 34 (4ltena 24, Altena-Works 10)"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/github-dark.svg"><img src="assets/github-light.svg" width="100%" alt="GitHub — Contributions in the last year: 3,115 / Top languages by commit: Rust 68.8%, Python 14.4%, TypeScript 6.3%, Swift 5.8%, JavaScript 4.6% / Stats: Commits 2,026 (Own repos 1,970, Other repos 56); Pull requests 39 (Merged 35, Open 2, Closed 2); Issues 26 (Closed 14, Open 12); Stars 67 (Lux 46, 4ltena 9, combu-tokenizer 5, 4 others 7); Repositories 34 (4ltena 24, Altena-Works 10)"></picture>
 <!-- github:end -->
 
 <!-- projects:start -->
@@ -17,7 +17,7 @@
 
 <!-- oss:start -->
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss-dark.svg"><img src="assets/oss-light.svg" width="100%" alt="OSS Contributions — 1 merged PR"></picture>
-<a href="https://github.com/jammaru/sakutto/pull/141"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss-jammaru-sakutto-dark.svg"><img src="assets/oss-jammaru-sakutto-light.svg" width="100%" alt="jammaru/sakutto (343 stars): A browser extension for easy on-device translation with a local LLM (PLaMo). Private, free, no server needed. Merged PR: #141 Skip prefetch for already-translated selections (2026-11-19)"></picture></a>
+<a href="https://github.com/jammaru/sakutto/pull/141"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss-jammaru-sakutto-dark.svg"><img src="assets/oss-jammaru-sakutto-light.svg" width="100%" alt="jammaru/sakutto (344 stars): A browser extension for easy on-device translation with a local LLM (PLaMo). Private, free, no server needed. Merged PR: #141 Skip prefetch for already-translated selections (2026-11-19)"></picture></a>
 <!-- oss:end -->
 
 <!-- skills:start -->
