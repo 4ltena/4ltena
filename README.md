@@ -17,7 +17,7 @@
 
 <!-- oss:start -->
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss-dark.svg"><img src="assets/oss-light.svg" width="100%" alt="OSS Contributions — 1 merged PR"></picture>
-<a href="https://github.com/jammaru/sakutto/pull/141"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss-jammaru-sakutto-dark.svg"><img src="assets/oss-jammaru-sakutto-light.svg" width="100%" alt="jammaru/sakutto (348 stars): A browser extension for easy on-device translation with a local LLM (PLaMo). Private, free, no server needed. Merged PR: #141 Skip prefetch for already-translated selections (2026-11-19)"></picture></a>
+<a href="https://github.com/jammaru/sakutto/pull/141"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss-jammaru-sakutto-dark.svg"><img src="assets/oss-jammaru-sakutto-light.svg" width="100%" alt="jammaru/sakutto (349 stars): A browser extension for easy on-device translation with a local LLM (PLaMo). Private, free, no server needed. Merged PR: #141 Skip prefetch for already-translated selections (2026-11-19)"></picture></a>
 <!-- oss:end -->
 
 <!-- skills:start -->
